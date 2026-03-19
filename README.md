@@ -1,4 +1,4 @@
-# EduNexus - CampusCore 🎓
+# EduNexus - CampusCore 
 
 A modern educational portal designed for students and admins to manage and share academic resources.
 
