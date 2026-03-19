@@ -2,14 +2,14 @@
 
 A modern educational portal designed for students and admins to manage and share academic resources.
 
-## 🚀 Features
+##  Features
 - **Admin Dashboard**: Manage user accounts and resources efficiently.
 - **Resource Management**: Seamlessly share study materials, documents, and other academic assets.
 - **Firebase Integration**: Secure authentication and storage powered by Firebase.
 - **Modern UI**: Built with Next.js for a responsive and delightful user experience.
 - **Spring Boot Backend**: Robust and scalable backend for handling core logic and data.
 
-## 📁 Repository Structure
+##  Repository Structure
 - **`/frontend`**: Next.js application with Tailwind CSS.
 - **`/backend`**: Spring Boot (Java) application using MySQL.
 
@@ -32,8 +32,8 @@ A modern educational portal designed for students and admins to manage and share
    - Add your Firebase configuration keys.
 4. Run the application: `npm run dev`.
 
-## ✅ Safe Deployment & Contributions
+##  Safe Deployment & Contributions
 This repository is configured to exclude sensitive configuration files (`.env`, `*-service-account.json`). Ensure you never commit these files to Git!
 
 ---
-Developed with ❤️ by [HariOm-Coder-Ambadnya](https://github.com/HariOm-Coder-Ambadnya)
+Developed by [HariOm-Coder-Ambadnya](https://github.com/HariOm-Coder-Ambadnya)
