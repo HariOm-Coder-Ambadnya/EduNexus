@@ -1,0 +1,34 @@
+# Node
+node_modules/
+.next/
+out/
+build/
+.env*
+!.env.example
+
+# Maven
+target/
+*.class
+.mvn/
+mvnw
+mvnw.cmd
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+*.zip
+*.log
+backend_log.txt
+server_log.txt
+server_log_utf8.txt
+*-service-account.json
+tracked_files.txt
+push_error*.txt

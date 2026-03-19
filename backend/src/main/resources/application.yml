@@ -1,0 +1,39 @@
+spring:
+  application:
+    name: backend
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/scholardb?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+    username: ${DB_USERNAME:root}
+    password: ${DB_PASSWORD:your_password}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    database-platform: org.hibernate.dialect.MySQLDialect
+    properties:
+      hibernate:
+        format_sql: true
+
+  servlet:
+    multipart:
+      enabled: true
+      max-file-size: 50MB
+      max-request-size: 55MB
+
+server:
+  port: 8080
+
+firebase:
+  project-id: your-firebase-project-id
+  credentials-path: ${FIREBASE_CREDENTIALS:firebase-service-account.json}
+
+cors:
+  allowed-origins: http://localhost:3000,http://localhost:3001
+
+logging:
+  level:
+    com.rishikesh.monochromescholar: INFO
+    org.springframework.security: WARN
